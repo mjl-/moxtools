@@ -14,7 +14,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/mjl-/sherpats"
+	"xmjl.nl/sherpats"
 )
 
 func check(err error, action string) {

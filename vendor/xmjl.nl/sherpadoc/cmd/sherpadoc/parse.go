@@ -18,7 +18,7 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/mjl-/sherpadoc"
+	"xmjl.nl/sherpadoc"
 )
 
 // ParsedPackage possibly includes some of its imports because the package that contains the section references it.
@@ -437,7 +437,7 @@ func gatherFieldType(typeName string, f *field, e ast.Expr, fieldTag *ast.BasicL
 			logFatalLinef(pp, t.Pos(), "unsupported field type %q used in type %q in package %q", name, typeName, pp.Path)
 		}
 		if commaString && name != "int64s" && name != "uint64s" {
-			logFatalLinef(pp, t.Pos(), "unsupported tag `json:,\"string\"` for non-64bit int in %s.%s", typeName, f.Name)
+			logFatalLinef(pp, t.Pos(), "unsupported tag `json:\",string\"` for non-64bit int in %s.%s", typeName, f.Name)
 		}
 		return append(nullablePrefix, name)
 	case *ast.ArrayType:

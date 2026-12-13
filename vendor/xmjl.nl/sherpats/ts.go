@@ -2,7 +2,7 @@ package sherpats
 
 const libTS = `export const defaultBaseURL = BASEURL
 
-// NOTE: code below is shared between github.com/mjl-/sherpaweb and github.com/mjl-/sherpats.
+// NOTE: code below is shared between xmjl.nl/sherpaweb and xmjl.nl/sherpats.
 // KEEP IN SYNC.
 
 export const supportedSherpaVersion = 1

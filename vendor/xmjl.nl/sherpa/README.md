@@ -4,18 +4,18 @@ Sherpa is a Go library for creating a [sherpa API](https://www.ueber.net/who/mjl
 
 This library makes it trivial to export Go functions as a sherpa API with an http.Handler.
 
-Your API will automatically be documented: github.com/mjl-/sherpadoc reads your Go source, and exports function and type comments as API documentation.
+Your API will automatically be documented: xmjl.nl/sherpadoc reads your Go source, and exports function and type comments as API documentation.
 
-See the [documentation](https://godoc.org/github.com/mjl-/sherpa).
+See https://pkg.go.dev/xmjl.nl/sherpa
 
 
 ## Examples
 
 A public sherpa API: https://www.sherpadoc.org/#https://www.sherpadoc.org/example/
 
-That web application is [sherpaweb](https://github.com/mjl-/sherpaweb). It shows documentation for any sherpa API but also includes an API called Example for demo purposes.
+That web application is https://xmjl.nl/sherpaweb. It shows documentation for any sherpa API but also includes an API called Example for demo purposes.
 
-[Ding](https://github.com/mjl-/ding/) is a more elaborate web application built with this library.
+https://xmjl.nl/ding is a more elaborate web application built with this library.
 
 
 # About

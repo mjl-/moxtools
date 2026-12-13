@@ -49,7 +49,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/mjl-/sherpadoc"
+	"xmjl.nl/sherpadoc"
 
 	"golang.org/x/mod/modfile"
 )

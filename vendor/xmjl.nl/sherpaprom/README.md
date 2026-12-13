@@ -2,7 +2,7 @@
 
 Go package with a Prometheus [1] collector for Sherpa API's [2,3]. It provides a prometheus collector that implements interface Collector.
 
-Read the godoc documentation at https://godoc.org/github.com/mjl-/sherpaprom
+Read the godoc documentation at https://pkg.go.dev/xmjl.nl/sherpaprom
 
 [1] Prometheus: https://prometheus.io/
 [2] Sherpa protocol: https://www.ueber.net/who/mjl/sherpa/

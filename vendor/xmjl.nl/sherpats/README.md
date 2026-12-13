@@ -5,7 +5,7 @@ Sherpats reads the (machine-readable) documentation for a [sherpa API](https://w
 	sherpadoc MyAPI >myapi.json
 	sherpats < myapi.json >myapi.ts
 
-Read the [sherpats documentation](https://godoc.org/github.com/mjl-/sherpats).
+See https://pkg.go.dev/xmjl.nl/sherpats
 
 
 # Tips

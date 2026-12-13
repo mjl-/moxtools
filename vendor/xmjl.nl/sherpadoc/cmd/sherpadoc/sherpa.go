@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/mjl-/sherpadoc"
+	"xmjl.nl/sherpadoc"
 )
 
 func sherpaSection(sec *section) *sherpadoc.Section {

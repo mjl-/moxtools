@@ -5,11 +5,10 @@ go 1.26.0
 require (
 	github.com/mjl-/adns v0.0.0-20260809141028-22f885debe71
 	github.com/mjl-/mox v0.0.16
-	github.com/mjl-/sherpa v0.6.7
-	github.com/mjl-/sherpadoc v0.0.18
-	github.com/mjl-/sherpaprom v0.0.2
-	github.com/mjl-/sherpats v0.0.6
 	github.com/prometheus/client_golang v1.18.0
+	xmjl.nl/sherpa v0.7.0
+	xmjl.nl/sherpadoc v0.0.19
+	xmjl.nl/sherpaprom v0.0.3
 )
 
 require (
@@ -27,4 +26,10 @@ require (
 	golang.org/x/text v0.45.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
 	google.golang.org/protobuf v1.31.0 // indirect
+	xmjl.nl/sherpats v0.0.7 // indirect
+)
+
+tool (
+	xmjl.nl/sherpadoc/cmd/sherpadoc
+	xmjl.nl/sherpats/cmd/sherpats
 )
