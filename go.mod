@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/mjl-/adns v0.0.0-20260809141028-22f885debe71
-	github.com/mjl-/mox v0.0.16
+	github.com/mjl-/mox v0.0.18
 	github.com/prometheus/client_golang v1.18.0
 	xmjl.nl/sherpa v0.7.0
 	xmjl.nl/sherpadoc v0.0.19
